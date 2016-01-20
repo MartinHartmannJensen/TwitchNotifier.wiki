@@ -1,1 +1,3 @@
-Welcome to the TwitchNotifier wiki!
+## Getting Started - A Quick Guide
+
+Sorry, coming soon!
